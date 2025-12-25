@@ -13,6 +13,7 @@ const menuItems = [
   { name: 'Home', href: '/' },
   { name: 'About', href: '/about' },
   { name: 'Work', href: '/work' },
+  { name: 'Services', href: '/services' },
   { name: 'Contact', href: '/contact' },
 ]
 
@@ -121,7 +122,7 @@ export function Menu({ isOpen, onClose }: MenuProps) {
       {/* MENU PANEL */}
       <div
         ref={menuRef}
-        className='fixed top-0 right-0 h-full w-full md:w-[500px] bg-(--background) z-999 translate-x-full'
+        className='fixed top-0 right-0 h-full w-full md:w-125 bg-(--background) z-999 translate-x-full'
         style={{ willChange: 'transform' }}
       >
         {/* CLOSE BUTTON */}
@@ -140,7 +141,7 @@ export function Menu({ isOpen, onClose }: MenuProps) {
         </div>
 
         {/* MENU CONTENT */}
-        <div className='flex flex-col justify-center h-full px-16 md:px-20'>
+        <div className='flex flex-col justify-center mt-16 px-16 md:px-20'>
           <nav>
             <ul className='space-y-2'>
               {menuItems.map((item, index) => (
@@ -157,7 +158,7 @@ export function Menu({ isOpen, onClose }: MenuProps) {
                     onClick={onClose}
                     className='group relative block py-4 overflow-hidden'
                   >
-                    <span className='relative text-6xl md:text-7xl font-bold text-(--text) inline-block transition-transform duration-500 group-hover:translate-x-4'>
+                    <span className='relative text-5xl md:text-7xl font-bold text-(--text) inline-block transition-transform duration-500 group-hover:translate-x-4'>
                       {item.name}
                     </span>
                     <span className='absolute bottom-0 left-0 w-0 h-0.5 bg-(--primary) transition-all duration-500 group-hover:w-full'></span>
@@ -175,15 +176,15 @@ export function Menu({ isOpen, onClose }: MenuProps) {
             }}
           >
             <div className='flex gap-6 text-sm text-neutral-400'>
-              <Link href='https://github.com' className='hover:text-(--text) transition-colors'>
+              <a href='https://github.com/raju1270' target='_blank' rel='noopener noreferrer' className='hover:text-(--text) transition-colors'>
                 GitHub
-              </Link>
-              <Link href='https://linkedin.com' className='hover:text-(--text) transition-colors'>
+              </a>
+              <a href='https://linkedin.com/in/raju306' target='_blank' rel='noopener noreferrer' className='hover:text-(--text) transition-colors'>
                 LinkedIn
-              </Link>
-              <Link href='https://twitter.com' className='hover:text-(--text) transition-colors'>
-                Twitter
-              </Link>
+              </a>
+              <a href='mailto:rajuweb7@gmail.com' className='hover:text-(--text) transition-colors'>
+                Email
+              </a>
             </div>
             <p className='text-xs text-neutral-500'>
               © {new Date().getFullYear()} Raju. All rights reserved.
