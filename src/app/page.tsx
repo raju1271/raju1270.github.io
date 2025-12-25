@@ -268,64 +268,7 @@ export default function Home() {
           </div>
         </section>
 
-        {/* STAGGER */}
-        {/* <section className='min-h-screen flex items-center justify-center px-8'>
-          <div ref={staggerRef} className='max-w-4xl w-full'>
-            <h2 className='text-4xl font-bold mb-12 text-center text-black dark:text-white'>
-              Stagger Animation
-            </h2>
-            <div className='grid grid-cols-3 gap-8'>
-              {[1, 2, 3, 4, 5, 6, 7, 8, 9].map((num) => (
-                <div
-                  key={num}
-                  className='stagger-item aspect-square bg-linear-to-br from-cyan-400 to-blue-500 rounded-xl flex items-center justify-center text-white text-3xl font-bold'
-                  style={{ willChange: 'transform, opacity' }}
-                >
-                  {num}
-                </div>
-              ))}
-            </div>
-          </div>
-        </section> */}
 
-        {/* INFO SECTION */}
-        {/* <section className='min-h-screen flex items-center justify-center px-8'>
-          <div className='max-w-3xl space-y-8'>
-            <h2 className='text-4xl font-bold text-black dark:text-white'>How to Use</h2>
-            <div className='space-y-4 text-lg text-gray-600 dark:text-gray-400'>
-              <p>
-                All animations are created using GSAP ScrollTrigger and work seamlessly with Lenis
-                smooth scrolling.
-              </p>
-              <p>
-                Check the{' '}
-                <code className='bg-gray-100 dark:bg-gray-800 px-2 py-1 rounded'>
-                  src/components
-                </code>{' '}
-                folder for reusable animation components.
-              </p>
-              <p>
-                Read{' '}
-                <code className='bg-gray-100 dark:bg-gray-800 px-2 py-1 rounded'>
-                  GSAP_LENIS_SETUP.md
-                </code>{' '}
-                for detailed documentation.
-              </p>
-              <p>
-                Check{' '}
-                <code className='bg-gray-100 dark:bg-gray-800 px-2 py-1 rounded'>
-                  QUICK_REFERENCE.md
-                </code>{' '}
-                for a quick API reference.
-              </p>
-            </div>
-          </div>
-        </section> */}
-
-        {/* FOOTER */}
-        <footer className='py-16 text-center text-gray-500'>
-          <p>Built with Next.js, GSAP, and Lenis</p>
-        </footer>
       </div>
     </div>
   )
